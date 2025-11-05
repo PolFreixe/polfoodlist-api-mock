@@ -1,0 +1,88 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Chicken Sandwich",
+      "prices": {
+        "retail": "7.99",
+        "crew": "6.99",
+        "happyHour": "5.99",
+        "businessInvitation": "7.49",
+        "touristInvitation": "8.49"
+      },
+      "currency": "EUR",
+      "stock": 2,
+      "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836"
+    },
+    {
+      "id": 2,
+      "name": "Vegetarian Wrap",
+      "prices": {
+        "retail": "6.49",
+        "crew": "5.49",
+        "happyHour": "4.99",
+        "businessInvitation": "6.19",
+        "touristInvitation": "6.99"
+      },
+      "currency": "EUR",
+      "stock": 1,
+      "imageUrl": "https://images.unsplash.com/photo-1464306076886-debca5e8a6b0"
+    },
+    {
+      "id": 3,
+      "name": "Fruit Salad",
+      "prices": {
+        "retail": "4.99",
+        "crew": "4.49",
+        "happyHour": "3.99",
+        "businessInvitation": "4.69",
+        "touristInvitation": "5.29"
+      },
+      "currency": "EUR",
+      "stock": 1,
+      "imageUrl": "https://images.unsplash.com/photo-1502741338009-cac2772e18bc"
+    },
+    {
+      "id": 4,
+      "name": "Cheese & Crackers",
+      "prices": {
+        "retail": "5.50",
+        "crew": "4.99",
+        "happyHour": "4.49",
+        "businessInvitation": "5.19",
+        "touristInvitation": "5.99"
+      },
+      "currency": "EUR",
+      "stock": 1,
+      "imageUrl": "https://images.unsplash.com/photo-1519864600265-abb23847ef2c"
+    },
+    {
+      "id": 5,
+      "name": "Sparkling Water",
+      "prices": {
+        "retail": "2.00",
+        "crew": "1.80",
+        "happyHour": "1.50",
+        "businessInvitation": "1.90",
+        "touristInvitation": "2.20"
+      },
+      "currency": "EUR",
+      "stock": 0,
+      "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836"
+    },
+    {
+      "id": 6,
+      "name": "Coffee",
+      "prices": {
+        "retail": "2.50",
+        "crew": "2.20",
+        "happyHour": "1.99",
+        "businessInvitation": "2.30",
+        "touristInvitation": "2.60"
+      },
+      "currency": "EUR",
+      "stock": 0,
+      "imageUrl": "https://images.unsplash.com/photo-1511920170033-f8396924c348"
+    }
+  ]
+}
